@@ -68,3 +68,25 @@ Los enlaces devueltos identifican el cliente para medir las visitas que llegan a
 This repository contains connector documentation and the public MCP Registry manifest, not Fieldform's backend, user records, credentials or provider data archives. The live service runs at fieldform.top. Data-source rights remain with their respective owners; this listing does not grant bulk redistribution rights.
 
 The publication workflow uses GitHub's short-lived OIDC identity to publish this repository's registry namespace. It contains no persistent registry key or site secret.
+## Connector package
+
+The repository can be installed as a remote MCP plugin. The Grok Build package
+uses `.grok-plugin/plugin.json` and `.mcp.json`; Cursor uses
+`.cursor-plugin/plugin.json` and `mcp.json`. They connect to the same Fieldform
+service with different disclosed source tags. No executable hooks, local shell
+commands, filesystem access, downloaded binaries, credentials or API keys are
+included. Public tools are `find_matches` and `get_match`.
+
+Outbound endpoint: `https://fieldform.top/api/sports-mcp` over HTTPS, for public
+read-only sports requests. The source tag is documented in the privacy notice.
+The public package neither places wagers nor initiates purchases/transfers.
+Authenticated ChatGPT-only functionality is not exposed by these manifests.
+
+The MIT license covers the connector package files and documentation in this
+repository. It does not license Fieldform's hosted backend, private accounts,
+brand assets, or third-party sports datasets; their separate terms still apply.
+
+Marketplace submission, marketplace approval and personal installation are
+different steps. A GitHub PR does not make the plugin publicly listed until its
+catalog maintainers approve and merge it.
+

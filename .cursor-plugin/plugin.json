@@ -1,0 +1,12 @@
+{
+  "name": "fieldform-sports",
+  "displayName": "Fieldform Sports",
+  "version": "1.1.0",
+  "description": "Read Fieldform sports schedules, confirmed final scores, available match context and pregame estimates in English or Spanish.",
+  "author": { "name": "Fieldform", "url": "https://fieldform.top/" },
+  "homepage": "https://fieldform.top/",
+  "repository": "https://github.com/infocubatv/fieldform-sports",
+  "license": "MIT",
+  "keywords": ["fieldform", "fieldform sports"],
+  "mcpServers": "./mcp.json"
+}
