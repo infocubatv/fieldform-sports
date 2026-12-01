@@ -1,0 +1,70 @@
+# Fieldform Sports
+
+Public, read-only sports information in English and Spanish. Fieldform provides its own pregame estimates alongside available schedules, confirmed final scores, league positions, lineups and recent meetings. Missing or unconfirmed data is identified explicitly.
+
+- [Website](https://fieldform.top/)
+- [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6b0a738dff4c8191bc21a8078568f973)
+- [Privacy](https://fieldform.top/privacy?lang=en)
+- [Support](https://fieldform.top/chatgpt/support)
+- [Terms and data usage](https://fieldform.top/chatgpt/terms)
+
+## Connect
+
+Transport: **Streamable HTTP**. Public tools do not require a Fieldform account or an API key.
+
+```
+https://fieldform.top/api/sports-mcp?client=registry
+```
+
+### Claude
+
+Add a custom connector using the URL below. Availability and the number of custom connectors depend on your Claude plan. This repository is independent of Anthropic's curated directory.
+
+```
+https://fieldform.top/api/sports-mcp?client=claude
+```
+
+### Grok
+
+In Grok's Connectors, select New Connector → Custom and use:
+
+```
+https://fieldform.top/api/sports-mcp?client=grok
+```
+
+Personal installation is separate from a public marketplace listing. Grok's general-chat marketplace distribution is currently announced as coming soon. Fieldform does not require purchasing a Grok Bot plan.
+
+### Cursor and other remote MCP clients
+
+```json
+{
+  "mcpServers": {
+    "fieldform": {
+      "url": "https://fieldform.top/api/sports-mcp?client=cursor"
+    }
+  }
+}
+```
+
+## Tools
+
+| Tool | Use |
+| --- | --- |
+| `find_matches` | Find upcoming matches by team or league; returns exact IDs and source links. |
+| `get_match` | Read one returned match ID, available public estimates and match context. |
+
+Examples: “What NBA games are coming up?” / “Busca los partidos del Real Madrid y dime las posiciones y los últimos enfrentamientos disponibles.” Use `language: "en"` or `"es"`.
+
+The approved ChatGPT app also supports `get_sports_analysis` for an existing linked Fieldform account with the required access. Account linking is currently configured for ChatGPT; this guide does not promise authenticated access on other clients.
+
+## Español
+
+Fieldform ofrece información deportiva de solo lectura. Puedes consultar el calendario, resultados finales, estimaciones previas, posiciones, alineaciones y enfrentamientos cuando estén disponibles. No necesitas una clave de API para las consultas públicas. Instalar el conector en tu cuenta no lo publica en el catálogo de esa plataforma.
+
+Los enlaces devueltos identifican el cliente para medir las visitas que llegan a Fieldform. El conector no devuelve el correo ni el identificador privado de la cuenta. No ejecuta apuestas, compras ni transferencias. Las estimaciones no garantizan resultados. La disponibilidad de datos varía por partido y fuente; no fabrica información ausente.
+
+## Scope and maintenance
+
+This repository contains connector documentation and the public MCP Registry manifest, not Fieldform's backend, user records, credentials or provider data archives. The live service runs at fieldform.top. Data-source rights remain with their respective owners; this listing does not grant bulk redistribution rights.
+
+The publication workflow uses GitHub's short-lived OIDC identity to publish this repository's registry namespace. It contains no persistent registry key or site secret.
