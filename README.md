@@ -1,12 +1,21 @@
 # Fieldform Sports
 
-Public, read-only sports information in English and Spanish. Fieldform provides its own pregame estimates alongside available schedules, confirmed final scores, league positions, lineups and recent meetings. Missing or unconfirmed data is identified explicitly.
+Fieldform Sports is a bilingual sports data and forecasting site. Browse match schedules, confirmed final scores, and pregame forecasts. League standings, lineups and head-to-head results are shown when available. Fieldform does not accept bets or link to sportsbooks; predictions do not guarantee results. The public MCP tools are read-only.
 
-- [Website](https://fieldform.top/)
+- [Official website: schedules, scores and forecasts](https://fieldform.top/)
 - [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6b0a738dff4c8191bc21a8078568f973)
 - [Privacy](https://fieldform.top/privacy?lang=en)
 - [Support](https://fieldform.top/chatgpt/support)
 - [Terms and data usage](https://fieldform.top/chatgpt/terms)
+
+## Verified forecast examples / Pronósticos comprobados
+
+- [English: Three forecasts checked against their final scores](https://fieldform.top/en/predictions/verified-history/)
+- [Español: Tres pronósticos comprobados con su resultado final](https://fieldform.top/es/predicciones/historial)
+
+Both versions show the forecast recorded before each game alongside its final score. This selected sample (two correct picks and one miss) is not an overall accuracy rate.
+
+Las dos versiones muestran el pronóstico registrado antes de cada partido y su marcador final. La muestra (dos aciertos y un fallo) no es una tasa general de aciertos.
 
 ## Connect
 
@@ -61,7 +70,7 @@ The approved ChatGPT app also supports `get_sports_analysis` for an existing lin
 
 Fieldform ofrece información deportiva de solo lectura. Puedes consultar el calendario, resultados finales, estimaciones previas, posiciones, alineaciones y enfrentamientos cuando estén disponibles. No necesitas una clave de API para las consultas públicas. Instalar el conector en tu cuenta no lo publica en el catálogo de esa plataforma.
 
-Los enlaces devueltos identifican el cliente para medir las visitas que llegan a Fieldform. El conector no devuelve el correo ni el identificador privado de la cuenta. No ejecuta apuestas, compras ni transferencias. Las estimaciones no garantizan resultados. La disponibilidad de datos varía por partido y fuente; no fabrica información ausente.
+Los enlaces devueltos identifican el cliente para medir las visitas que llegan a Fieldform. El conector no devuelve el correo ni el identificador privado de la cuenta. No ejecuta apuestas, compras ni transferencias. Fieldform no acepta apuestas ni enlaza a casas de apuestas. Las estimaciones no garantizan resultados. La disponibilidad de datos varía por partido y fuente; no fabrica información ausente.
 
 ## Scope and maintenance
 
