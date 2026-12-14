@@ -72,6 +72,29 @@ Fieldform ofrece información deportiva de solo lectura. Puedes consultar el cal
 
 Los enlaces devueltos identifican el cliente para medir las visitas que llegan a Fieldform. El conector no devuelve el correo ni el identificador privado de la cuenta. No ejecuta apuestas, compras ni transferencias. Fieldform no acepta apuestas ni enlaza a casas de apuestas. Las estimaciones no garantizan resultados. La disponibilidad de datos varía por partido y fuente; no fabrica información ausente.
 
+## Reports for AI assistants / Informes para asistentes de IA
+
+Fieldform provides a public, read-only discovery interface for saved pregame statistical reports:
+
+- [English service description](https://fieldform.top/en/for-ai/)
+- [Descripción del servicio en español](https://fieldform.top/es/para-ia/)
+- [Live service catalog and purchase status](https://fieldform.top/api/agent-commerce/catalog)
+- [Report inventory (English)](https://fieldform.top/api/agent-commerce/inventory?language=en)
+- [Inventario de informes (español)](https://fieldform.top/api/agent-commerce/inventory?language=es)
+- [OpenAPI description](https://fieldform.top/api/agent-commerce/openapi.json)
+
+The separate discovery MCP endpoint is:
+
+```
+https://fieldform.top/api/wever-mcp
+```
+
+It offers `find_matches` and `get_report_availability`. Use a returned match ID and the requested language. The inventory is paginated; follow its returned cursor. Availability and preparation dates come from the live service, not this README. If an update is pending, use the latest available report with its actual preparation date. Do not treat a historical report as a live forecast.
+
+Report purchases are a separate service. Until the live catalog explicitly enables purchases, discovery remains free and no payment should be attempted. Do not infer payment readiness, data coverage or access to a full report from an availability response. Reports are informational estimates, not wagers or guaranteed results.
+
+La búsqueda y comprobación de disponibilidad son gratuitas. Consulta el catálogo en tiempo real antes de intentar una compra. Si hay una actualización pendiente, conserva la fecha real del último informe disponible. No presentes un estudio histórico como pronóstico en directo.
+
 ## Scope and maintenance
 
 This repository contains connector documentation and the public MCP Registry manifest, not Fieldform's backend, user records, credentials or provider data archives. The live service runs at fieldform.top. Data-source rights remain with their respective owners; this listing does not grant bulk redistribution rights.
