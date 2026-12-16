@@ -91,9 +91,9 @@ https://fieldform.top/api/wever-mcp
 
 It offers `find_matches` and `get_report_availability`. Use a returned match ID and the requested language. The inventory is paginated; follow its returned cursor. Availability and preparation dates come from the live service, not this README. If an update is pending, use the latest available report with its actual preparation date. Do not treat a historical report as a live forecast.
 
-Report purchases are a separate service. Until the live catalog explicitly enables purchases, discovery remains free and no payment should be attempted. Do not infer payment readiness, data coverage or access to a full report from an availability response. Reports are informational estimates, not wagers or guaranteed results.
+MCP lookups and availability checks are free. Advanced pregame reports combine autonomous AI research and quantitative analysis. The separate [Stripe MPP service](https://fieldform.top/en/for-ai/) on Tempo costs US$0.10 per match, report version and language (English or Spanish). The US$10/month website subscription includes the same reports. Before any authorized payment, check that the live catalog and the specific report both allow purchase. MCP never charges. Estimates are informational and do not guarantee results.
 
-La búsqueda y comprobación de disponibilidad son gratuitas. Consulta el catálogo en tiempo real antes de intentar una compra. Si hay una actualización pendiente, conserva la fecha real del último informe disponible. No presentes un estudio histórico como pronóstico en directo.
+Las consultas y la verificación de disponibilidad en MCP son gratuitas. Los informes prepartido de Avanzado combinan investigación autónoma con IA y análisis cuantitativo. El [servicio independiente de Stripe MPP](https://fieldform.top/es/para-ia/) en Tempo cuesta US$0,10 por partido, versión e idioma (español o inglés). La suscripción web de US$10 al mes incluye los mismos informes. Antes de cualquier pago autorizado, comprueba que el catálogo y el informe permitan la compra. MCP nunca cobra. Las estimaciones son informativas y no garantizan resultados.
 
 ## Scope and maintenance
 
