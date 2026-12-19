@@ -41,7 +41,7 @@ In Grok's Connectors, select New Connector → Custom and use:
 https://fieldform.top/api/sports-mcp?client=grok
 ```
 
-Personal installation is separate from a public marketplace listing. Grok's general-chat marketplace distribution is currently announced as coming soon. Fieldform does not require purchasing a Grok Bot plan.
+Personal installation is separate from a public marketplace listing. Check the platform's current connector support and availability; this package does not require a separate Fieldform API key.
 
 ### Cursor and other remote MCP clients
 
@@ -57,12 +57,17 @@ Personal installation is separate from a public marketplace listing. Grok's gene
 
 ## Tools
 
+The public server reports version **1.3.0** and MCP protocol `2025-06-18` in its initialization response. These are service version and protocol identifiers, not evidence of approval in third-party marketplaces.
+
 | Tool | Use |
 | --- | --- |
 | `find_matches` | Find upcoming matches by team or league; returns exact IDs and source links. |
 | `get_match` | Read one returned match ID, available public estimates and match context. |
+| `get_report_availability` | Check the saved report status, dates and availability for one match and language. No charge or report delivery. |
 
 Examples: “What NBA games are coming up?” / “Busca los partidos del Real Madrid y dime las posiciones y los últimos enfrentamientos disponibles.” Use `language: "en"` or `"es"`.
+
+League searches return up to 30 matches per page. Continue with `next_cursor` as `cursor` and `next_league` as `league` until `next_cursor` is null. Keep the language and exact match IDs. Search by team or matchup is a separate, bounded search.
 
 The approved ChatGPT app also supports `get_sports_analysis` for an existing linked Fieldform account with the required access. Account linking is currently configured for ChatGPT; this guide does not promise authenticated access on other clients.
 
@@ -107,7 +112,7 @@ uses `.grok-plugin/plugin.json` and `.mcp.json`; Cursor uses
 `.cursor-plugin/plugin.json` and `mcp.json`. They connect to the same Fieldform
 service with different disclosed source tags. No executable hooks, local shell
 commands, filesystem access, downloaded binaries, credentials or API keys are
-included. Public tools are `find_matches` and `get_match`.
+included. Public tools are `find_matches`, `get_match`, and `get_report_availability`.
 
 Outbound endpoint: `https://fieldform.top/api/sports-mcp` over HTTPS, for public
 read-only sports requests. The source tag is documented in the privacy notice.
