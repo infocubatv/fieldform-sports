@@ -5,6 +5,8 @@ Fieldform Sports is a bilingual sports data and forecasting site. Browse match s
 - [Official website: schedules, scores and forecasts](https://fieldform.top/en/?utm_source=fieldform_github)
 - [Calendario y pronósticos en español](https://fieldform.top/es/?utm_source=fieldform_github)
 - [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6b0a738dff4c8191bc21a8078568f973)
+- [Connector guide (English)](https://fieldform.top/en/connectors/)
+- [Guía de conectores (español)](https://fieldform.top/es/conectores/)
 - [Privacy](https://fieldform.top/privacy?lang=en)
 - [Support](https://fieldform.top/chatgpt/support)
 - [Terms and data usage](https://fieldform.top/chatgpt/terms)
@@ -91,9 +93,18 @@ Review permissions and use the CLI's MCP tool list to confirm the connection. Th
 - [Guía pública de conectores](https://fieldform.top/es/conectores/?utm_source=fieldform_github)
 - Para Copilot CLI y Gemini CLI, utiliza los comandos HTTP anteriores y revisa las solicitudes de permisos. La compatibilidad del servidor no acredita la publicación oficial en cada plataforma.
 
+## Public directories
+
+- [Official MCP Registry entry (JSON)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.infocubatv%2Ffieldform-sports&limit=10)
+- [Glama connector listing](https://glama.ai/mcp/connectors/io.github.infocubatv/fieldform-sports)
+- [AIAnytime listing](https://mcp.aianytime.net/s/fieldform-sports/)
+- [LobeHub listing](https://lobehub.com/mcp/infocubatv-fieldform-sports)
+
+Directory metadata can lag behind the registry. The presence of a listing does not guarantee publication in another assistant or availability of every tool. Check the registry for the current server version, and inspect the tools offered by your client.
+
 ## Tools
 
-The public server reports version **1.3.0** and MCP protocol `2025-06-18` in its initialization response. These are service version and protocol identifiers, not evidence of approval in third-party marketplaces.
+The public server reports version **1.3.0**. The remote endpoint negotiates a supported MCP protocol version during initialization. Service versions and negotiated protocols do not establish approval in third-party marketplaces.
 
 | Tool | Use |
 | --- | --- |
@@ -105,7 +116,17 @@ Examples: “What NBA games are coming up?” / “Busca los partidos del Real M
 
 League searches return up to 30 matches per page. Continue with `next_cursor` as `cursor` and `next_league` as `league` until `next_cursor` is null. Keep the language and exact match IDs. Search by team or matchup is a separate, bounded search.
 
-The approved ChatGPT app also supports `get_sports_analysis` for an existing linked Fieldform account with the required access. Account linking is currently configured for ChatGPT; this guide does not promise authenticated access on other clients.
+The public ChatGPT directory package is version **1.1.0** as checked on December 19, 2026. Its two published tools are `find_matches` and `get_match`. `get_report_availability` exists on the remote server but remains under review for publication in ChatGPT. Account-linked `get_sports_analysis` requires the relevant configuration, client approval and an eligible subscription; this README does not claim that it is currently published in the ChatGPT directory.
+
+### First lookup / Primera consulta
+
+For direct MCP clients, call `find_matches` with a lowercase league identifier and the requested language:
+
+```json
+{"league":"nba","language":"en"}
+```
+
+Use `"language":"es"` for Spanish. Read an exact returned match ID with `get_match`; never invent a match ID or pagination cursor. In ChatGPT, try “Find upcoming NBA games” or “Busca los próximos partidos de la NBA”. Public lookups are free; availability varies by client and by match.
 
 ## Español
 
