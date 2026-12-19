@@ -2,7 +2,8 @@
 
 Fieldform Sports is a bilingual sports data and forecasting site. Browse match schedules, confirmed final scores, and pregame forecasts. League standings, lineups and head-to-head results are shown when available. Fieldform does not accept bets or link to sportsbooks; predictions do not guarantee results. The public MCP tools are read-only.
 
-- [Official website: schedules, scores and forecasts](https://fieldform.top/)
+- [Official website: schedules, scores and forecasts](https://fieldform.top/en/?utm_source=fieldform_github)
+- [Calendario y pronósticos en español](https://fieldform.top/es/?utm_source=fieldform_github)
 - [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6b0a738dff4c8191bc21a8078568f973)
 - [Privacy](https://fieldform.top/privacy?lang=en)
 - [Support](https://fieldform.top/chatgpt/support)
@@ -55,6 +56,41 @@ Personal installation is separate from a public marketplace listing. Check the p
 }
 ```
 
+### GitHub Copilot and VS Code
+
+[Open the Fieldform MCP configuration in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522fieldform%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Ffieldform.top%252Fapi%252Fsports-mcp%253Fclient%253Dcopilot%2522%257D)
+
+Review the server configuration before choosing to install. It uses a remote HTTPS endpoint; no local process or Fieldform API key is required. Alternatively, use the **MCP: Add Server** command in a supported VS Code session, select HTTP, and enter the following address:
+
+```
+https://fieldform.top/api/sports-mcp?client=copilot
+```
+
+For GitHub Copilot CLI, the supported HTTP configuration command is:
+
+```sh
+copilot mcp add --transport http fieldform 'https://fieldform.top/api/sports-mcp?client=copilot'
+```
+
+See the [VS Code installation guide](https://code.visualstudio.com/docs/agent-customization/mcp-servers) and [Copilot CLI instructions](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers). This is a custom connection, not a claim of inclusion in GitHub's curated marketplace.
+
+### Gemini CLI
+
+Use the [Streamable HTTP configuration](https://geminicli.com/docs/tools/mcp-server/) in an existing Gemini CLI installation:
+
+```sh
+gemini mcp add --transport http fieldform 'https://fieldform.top/api/sports-mcp?client=gemini'
+```
+
+Review permissions and use the CLI's MCP tool list to confirm the connection. This is for Gemini CLI, not a claim of publication in the consumer Gemini app or Google Connected Apps.
+
+### Connect in Spanish / Conectar en español
+
+- [Abrir Fieldform en ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0a738dff4c8191bc21a8078568f973)
+- [Abrir la configuración de Fieldform en VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522fieldform%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Ffieldform.top%252Fapi%252Fsports-mcp%253Fclient%253Dcopilot%2522%257D)
+- [Guía pública de conectores](https://fieldform.top/es/conectores/?utm_source=fieldform_github)
+- Para Copilot CLI y Gemini CLI, utiliza los comandos HTTP anteriores y revisa las solicitudes de permisos. La compatibilidad del servidor no acredita la publicación oficial en cada plataforma.
+
 ## Tools
 
 The public server reports version **1.3.0** and MCP protocol `2025-06-18` in its initialization response. These are service version and protocol identifiers, not evidence of approval in third-party marketplaces.
@@ -75,7 +111,7 @@ The approved ChatGPT app also supports `get_sports_analysis` for an existing lin
 
 Fieldform ofrece información deportiva de solo lectura. Puedes consultar el calendario, resultados finales, estimaciones previas, posiciones, alineaciones y enfrentamientos cuando estén disponibles. No necesitas una clave de API para las consultas públicas. Instalar el conector en tu cuenta no lo publica en el catálogo de esa plataforma.
 
-Los enlaces devueltos identifican el cliente para medir las visitas que llegan a Fieldform. El conector no devuelve el correo ni el identificador privado de la cuenta. No ejecuta apuestas, compras ni transferencias. Fieldform no acepta apuestas ni enlaza a casas de apuestas. Las estimaciones no garantizan resultados. La disponibilidad de datos varía por partido y fuente; no fabrica información ausente.
+Los enlaces devueltos indican el canal declarado por el conector para medir las visitas que llegan a Fieldform; los clientes no identificados se registran por separado. El conector no devuelve el correo ni el identificador privado de la cuenta. No ejecuta apuestas, compras ni transferencias. Fieldform no acepta apuestas ni enlaza a casas de apuestas. Las estimaciones no garantizan resultados. La disponibilidad de datos varía por partido y fuente; no fabrica información ausente.
 
 ## Reports for AI assistants / Informes para asistentes de IA
 
