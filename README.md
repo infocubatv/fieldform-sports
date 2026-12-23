@@ -11,6 +11,13 @@ Fieldform Sports is a bilingual sports data and forecasting site. Browse match s
 - [Support](https://fieldform.top/chatgpt/support)
 - [Terms and data usage](https://fieldform.top/chatgpt/terms)
 
+## Competition guides and schedules / Guías y calendarios
+
+- UEFA Champions League: [English competition guide](https://fieldform.top/en/leagues/ucl?utm_source=fieldform_github) · [guía en español](https://fieldform.top/es/ligas/ucl?utm_source=fieldform_github).
+- Premier League: [English competition guide](https://fieldform.top/en/leagues/epl?utm_source=fieldform_github) · [guía en español](https://fieldform.top/es/ligas/epl?utm_source=fieldform_github).
+
+The competition pages explain their format, link to official references and display available matches and scores. A schedule with no listed games does not establish cancellation or the end of a competition. For MCP clients, begin with the exact lowercase league identifier `ucl` or `epl` and `language: "en"` or `"es"`; use returned match IDs for details. Public lookups do not execute wagers.
+
 ## Verified forecast examples / Pronósticos comprobados
 
 - [English: Three forecasts checked against their final scores](https://fieldform.top/en/predictions/verified-history/)
